@@ -5,3 +5,4 @@ __pycache__/
 .DS_Store
 .vscode/
 .streamlit/
+data/vehicles_us.csv
